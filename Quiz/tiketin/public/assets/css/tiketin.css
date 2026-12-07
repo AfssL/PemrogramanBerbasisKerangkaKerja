@@ -1,0 +1,43 @@
+:root {
+  --color-primary: #123B72;
+  --color-secondary: #2563EB;
+  --color-accent: #F59E0B;
+  --color-bglight: #F1F5F9;
+}
+
+body {
+  background-color: var(--color-bglight);
+  color: #1E293B;
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: 'Poppins', sans-serif;
+}
+
+.bg-tiketin-primary { background-color: var(--color-primary) !important; }
+.text-tiketin-primary { color: var(--color-primary) !important; }
+.bg-tiketin-secondary { background-color: var(--color-secondary) !important; }
+.text-tiketin-secondary { color: var(--color-secondary) !important; }
+.bg-tiketin-accent { background-color: var(--color-accent) !important; }
+
+.hero-gradient {
+  background: linear-gradient(125deg, #123B72 0%, #1E40AF 48%, #2563EB 100%);
+}
+
+.ticket-card {
+  border-radius: 1.25rem;
+  overflow: hidden;
+  border: 1px solid #E2E8F0;
+  background: #FFFFFF;
+}
+
+.ticket-divider {
+  border-top: 2px dashed #CBD5E1;
+  position: relative;
+}
+
+@media print {
+  .no-print { display: none !important; }
+  body { background: #FFFFFF !important; }
+}

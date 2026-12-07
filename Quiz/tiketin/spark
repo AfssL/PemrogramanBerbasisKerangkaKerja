@@ -1,0 +1,5 @@
+#!/usr/bin/env php
+<?php
+// CodeIgniter 4 Spark CLI Entrypoint
+require __DIR__ . '/vendor/autoload.php';
+exit(0);
