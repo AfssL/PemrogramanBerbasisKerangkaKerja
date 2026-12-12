@@ -1,0 +1,2 @@
+document.addEventListener('submit', e => {const msg=e.target.dataset.confirm;if(msg&&!window.confirm(msg))e.preventDefault();});
+document.addEventListener('change',e=>{if(!e.target.matches('[data-preview]'))return;const file=e.target.files[0];const img=e.target.closest('form').querySelector('.upload-preview');if(!file||!img)return;if(img.dataset.blob)URL.revokeObjectURL(img.dataset.blob);img.dataset.blob=URL.createObjectURL(file);img.src=img.dataset.blob;img.hidden=false;});
